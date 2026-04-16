@@ -19,7 +19,7 @@ Además del funcionamiento normal, el programa incluye una excepción personaliz
 La entrega se organiza con la siguiente estructura:
 
 ```text
-Taller1-{ID}/
+Taller1_LP/
 ├── src/
 │   └── main.rkt
 └── README.md
